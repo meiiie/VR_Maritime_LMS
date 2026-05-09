@@ -1,0 +1,50 @@
+name: Repo hygiene
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  hygiene:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Check forbidden Unity/local paths
+        shell: bash
+        run: |
+          set -euo pipefail
+          forbidden='^(Library|Logs|UserSettings|Temp|obj|\.codex|\.claude|\.agents)(/|$)|(^|/)\.mcp\.json$'
+          if git ls-files | grep -E "$forbidden"; then
+            echo "Forbidden generated/local files are tracked." >&2
+            exit 1
+          fi
+
+      - name: Check obvious secrets
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git grep -n -I -E 'sk-[A-Za-z0-9_-]{20,}|Bearer [A-Za-z0-9._-]{20,}' -- . ':!THIRD_PARTY_NOTICES.md'; then
+            echo "Potential secret detected." >&2
+            exit 1
+          fi
+
+      - name: Check large binary assets use LFS
+        shell: bash
+        run: |
+          set -euo pipefail
+          git lfs ls-files --name-only | sort > /tmp/lfs-files.txt
+          git ls-files | while read -r file; do
+            [ -f "$file" ] || continue
+            size=$(wc -c < "$file")
+            if [ "$size" -gt 5242880 ]; then
+              if ! grep -Fxq "$file" /tmp/lfs-files.txt; then
+                echo "$file is larger than 5 MB and is not tracked by Git LFS." >&2
+                exit 1
+              fi
+            fi
+          done

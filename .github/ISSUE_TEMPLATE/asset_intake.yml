@@ -1,0 +1,39 @@
+name: Asset intake
+description: Track a model, texture, sound, or generated asset before merge.
+title: "[Asset]: "
+labels: ["type: asset", "needs license review"]
+body:
+  - type: input
+    id: asset
+    attributes:
+      label: Asset name
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL or internal path
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License
+      placeholder: "MIT, CC0, CC BY 4.0, internal, generated, unknown"
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Files to import
+      description: List Unity paths.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Rights confirmed
+      options:
+        - label: Redistribution allowed
+        - label: Modification allowed
+        - label: Attribution recorded in THIRD_PARTY_NOTICES.md

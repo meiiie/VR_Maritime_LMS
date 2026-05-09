@@ -1,0 +1,11 @@
+# Default ownership for review routing.
+* @meiiie
+
+# High-risk areas.
+/Assets/Project/Scenes/ @meiiie
+/Assets/Project/Scripts/Maritime/ @meiiie
+/Assets/Project/Scripts/DesktopMockVR/ @meiiie
+/Assets/Project/Maritime/ @meiiie
+/ProjectSettings/ @meiiie
+/Packages/ @meiiie
+/THIRD_PARTY_NOTICES.md @meiiie

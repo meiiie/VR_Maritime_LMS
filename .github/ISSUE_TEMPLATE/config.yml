@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Setup and workflow docs
+    url: https://github.com/meiiie/VR_Maritime_LMS/tree/main/docs/development
+    about: Check project setup and development workflow first.

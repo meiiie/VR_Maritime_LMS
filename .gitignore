@@ -1,0 +1,50 @@
+# Unity generated files
+/Library/
+/Temp/
+/Obj/
+/obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+/Recordings/
+
+# IDE / editor
+/.vs/
+/.vscode/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Local AI / MCP / agent state
+/.agents/
+/.claude/
+/.codex/
+/.mcp.json
+/.tmp*
+/GeneratedAssets/
+
+# Unity crash and recovery output
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+sysinfo.txt
+crashlytics-build.properties
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Keep generated brand assets and project documentation tracked.
+!Media/brand/
+!docs/
