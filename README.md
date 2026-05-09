@@ -64,7 +64,7 @@ flowchart LR
   ECDIS["ElectronicChartDisplay"] --> Objective
 ```
 
-More detail: [docs/architecture/SYSTEM_OVERVIEW.md](docs/architecture/SYSTEM_OVERVIEW.md).
+More detail: [Docs/architecture/SYSTEM_OVERVIEW.md](Docs/architecture/SYSTEM_OVERVIEW.md).
 
 ## Repository Policy
 
@@ -73,6 +73,7 @@ This repository is the clean standalone home for the maritime training project. 
 - `main` should stay stable and openable in Unity.
 - Feature work should use pull requests.
 - New assets need a license note or source entry in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+- Source models live in [meiiie/model_lms](https://github.com/meiiie/model_lms). Do not merge that repo wholesale into this Unity project; follow [Docs/assets/MODEL_LMS_SYNC.md](Docs/assets/MODEL_LMS_SYNC.md) and import only approved runtime assets.
 - Do not commit API keys, `.mcp.json`, Unity `Library/`, generated IDE projects, or local AI-agent state.
 
 ## Legal And Attribution

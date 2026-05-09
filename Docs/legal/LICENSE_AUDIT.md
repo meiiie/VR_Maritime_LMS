@@ -7,9 +7,20 @@ This repository is a standalone bootstrap extracted from a fork of Meta/Oculus F
 ## Risk Areas
 
 - Third-party assets inherited from the original sample.
-- Maritime models imported from team asset libraries.
+- Maritime models imported from the `model_lms` source library.
 - Generated images and generated audio.
 - Unity package license terms.
+
+## model_lms Status
+
+- Repository: <https://github.com/meiiie/model_lms>
+- Role: source-art and asset-library repository.
+- Runtime import policy: documented in `Docs/assets/MODEL_LMS_SYNC.md`.
+- Current license status: pending explicit license/provenance confirmation.
+
+Do not describe `model_lms` assets as permissively licensed until each source
+model has a confirmed source record, author, generated-asset note if applicable,
+and redistribution decision.
 
 ## Required Before Public Release
 

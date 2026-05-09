@@ -29,7 +29,11 @@ Unity packages are consumed under their respective Unity package terms and packa
 
 ## Maritime Models
 
-The current maritime training models were integrated during the prototype handoff from the team model library.
+The current maritime training models were integrated during the prototype handoff from the team model library:
+
+- Source library: <https://github.com/meiiie/model_lms>
+- Sync policy: [Docs/assets/MODEL_LMS_SYNC.md](Docs/assets/MODEL_LMS_SYNC.md)
+- Current license status: provenance and redistribution review pending. Treat the source library as project-internal until the audit is complete, even though the GitHub repository is public.
 
 - Bridge cabin
 - Handysize hull
@@ -48,7 +52,7 @@ Before commercial distribution, run a final asset provenance review and replace 
 
 - File: `Media/brand/maritime-vr-hero.png`
 - Generated for this repository using the Codex image generation skill.
-- Prompt record: [docs/media/BRAND_PROMPTS.md](docs/media/BRAND_PROMPTS.md)
+- Prompt record: [Docs/media/BRAND_PROMPTS.md](Docs/media/BRAND_PROMPTS.md)
 
 ## Asset Intake Rule
 
