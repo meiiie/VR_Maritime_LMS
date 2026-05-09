@@ -199,9 +199,9 @@ namespace MaritimeLMS.LessonsEditor
     [InitializeOnLoad]
     public static class BridgeLayoutDiagnosticAutoHook
     {
-        // v3: bumped after Phase 18 camera-elevation so the diagnostic
-        // re-captures the new camera height + tilt.
-        private const string SessionStateKey = "MaritimeLMS.LayoutDiagRan.v3";
+        // v6: bumped after Phase 21 polish (LMS_UI_Canvas disabled,
+        // skybox set) for fresh diagnostic.
+        private const string SessionStateKey = "MaritimeLMS.LayoutDiagRan.v6";
 
         static BridgeLayoutDiagnosticAutoHook()
         {
