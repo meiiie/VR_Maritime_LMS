@@ -1,9 +1,11 @@
 # Maritime Equipment Module
 
 Source models live under `Assets/Project/Maritime/Models/<Equipment>/` and were
-imported from <https://github.com/meiiie/model_lms> (MIT, see project root LICENSE
-acknowledgements). Generated content (prefabs, materials) sits next to the source
-FBX so a designer can find everything for one device in one place.
+imported from <https://github.com/meiiie/model_lms>. The source library is under
+license/provenance audit; see `Docs/assets/MODEL_LMS_SYNC.md` and the project
+root notices before redistributing any model. Generated content (prefabs,
+materials) sits next to the source FBX so a designer can find everything for one
+device in one place.
 
 ## Architecture
 
